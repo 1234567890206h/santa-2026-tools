@@ -1,5 +1,7 @@
 # Santa 2026 Tools
 
+![Santa 2026 Tools](cover.png)
+
 Open tools I built for the Kaggle competition [Santa 2026 - The Elf Calculator](https://www.kaggle.com/competitions/santa-2026): write arithmetic programs (+ - * /, 48 registers, positive exact integers below a value limit) that produce every target number in as few instructions as possible.
 
 ## Files
